@@ -1,0 +1,13 @@
+[package]
+name = "velo-render"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+wgpu = { version = "24", default-features = false, features = ["wgsl"] }
+raw-window-handle = "0.6"
+cosmic-text = { version = "0.12", default-features = false, features = ["swash", "std"] }
+bytemuck = { version = "1", features = ["derive"] }
+log = "0.4"
+velo-config = { path = "../velo-config" }
+velo-term = { path = "../velo-term" }

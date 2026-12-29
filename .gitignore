@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+.cache/
+build/
+app/build/
+rust/target/
+app/src/main/jniLibs/arm64-v8a/*.so
+local.properties
+*.log
+*.apk

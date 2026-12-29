@@ -1,0 +1,11 @@
+[package]
+name = "velo-term"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+vte = "0.13"
+bitflags = "2"
+base64 = "0.22"
+unicode-width = "0.1"
+velo-config = { path = "../velo-config" }
